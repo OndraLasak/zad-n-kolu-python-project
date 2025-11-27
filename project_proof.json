@@ -1,0 +1,16 @@
+{
+    "timestamp": "2025-11-27T13:30:45.485140",
+    "project_folder": "C:\\ondrejlasak_2025_11_27",
+    "project_folder_hash": "f91a218a138e9736566a098fa5381f0a79efc534a85986f1374a681aee92e353",
+    "python_executable": "C:\\ondrejlasak_2025_11_27\\venv\\Scripts\\python.exe",
+    "python_version": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+    "public_ip": "195.39.44.178",
+    "local_ip": "10.129.0.106",
+    "unique_token": "84e475383bffb31ec7280956434de8ba65f40f979fabdf705b61faaab1d18fbb",
+    "system_info": {
+        "os": "Windows",
+        "os_version": "10.0.26100",
+        "machine": "AMD64",
+        "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel"
+    }
+}
